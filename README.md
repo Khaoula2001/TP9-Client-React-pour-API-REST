@@ -1,4 +1,4 @@
-# TP 9 — Client React pour API REST (Compte rendu)
+# TP 9 — Client React pour API REST
 
 Ce document résume, étape par étape, la réalisation d’un client React qui consomme une API REST « Comptes ».
 Il inclut les commandes utilisées, les extraits de code principaux, ainsi que les captures d’écran et la vidéo de démonstration.
@@ -154,10 +154,7 @@ Capture d’exécution et de compilation Webpack :
 
 - Vidéo de démonstration du fonctionnement de l’application :
 
-<video src="./screens/2025-10-31_00h56_37.mp4" controls width="720" poster="./screens/2025-10-31_00h29_09.png">
-  Votre navigateur ne supporte pas l’élément vidéo. Téléchargez la vidéo ici :
-  <a href="./screens/2025-10-31_00h56_37.mp4">./screens/2025-10-31_00h56_37.mp4</a>
-</video>
+https://github.com/user-attachments/assets/6a1b6160-6cbe-4613-b12d-0b4956b86824
 
 ---
 
